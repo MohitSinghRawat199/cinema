@@ -33,7 +33,7 @@ const Dragable = () => {
     let source = containerRef.current;
     let item = ItemRef.current;
     setData((prev)=>{
-        let newData ={...prev};
+        let newData = structuredClone(prev);;
         newData[source]=newData[source].filter((i)=>i!=item);
         newData[targetContainer]=[...newData[targetContainer],item];
         return newData;

@@ -17,6 +17,9 @@ import Slider from './components/slider/Slider'
 import Pagination from './components/Pagination'
 import Dragable from './components/Dragable/dragable'
 import SideBar from './components/SideBar/SideBar'
+import Tic from './components/tic_toe/tic'
+import Quetion from './components/Interview/Quetion'
+import Drag from './components/drag/Drag'
 // import Chat from './components/Chat/Chat'
 
 function App() {
@@ -66,6 +69,9 @@ function App() {
           <Route path="/Pagination" element={<Pagination/>} />
           <Route path='/Dragable' element={<Dragable/>}/>
           <Route path="/Sidebar" element={<SideBar/>}/>
+          <Route path="/tic" element={<Tic/>}/>
+          <Route path="/Quetion" element={<Quetion/>}/>
+          <Route path="/drag" element={<Drag/>}/>
           {/* <Route path="/Chat" element={<Chat/>}/> */}
         </Routes>
       </BrowserRouter>
